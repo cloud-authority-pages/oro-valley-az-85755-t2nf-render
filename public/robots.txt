@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://oro-valley-az-85755-t2nf.onrender.com/sitemap.xml
+Sitemap: https://oro-valley-az-85755-t2nf.onrender.com/dependable-refrigeration-appliance-repair-service/sitemap.xml
